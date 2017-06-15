@@ -4,3 +4,4 @@
 * [CodeSpecJS Supported Grammar](https://github.com/99xt/CodeSpecJS/wiki/CodeSpecJS-Supported-Grammar)
 * [Configuring Jenkins Environment](https://github.com/99xt/CodeSpecJS/wiki/Configuring-Jenkins-Environment)
 * [Configuring IDE Autocomplete for CodeSpecJS Grammar](https://github.com/99xt/CodeSpecJS/wiki/Configuring-IDE-Autocomplete-for-CodeSpecJS-Grammar)
+* [Advanced Configurations](https://github.com/99xt/CodeSpecJS/wiki/Advanced-Configurations)
