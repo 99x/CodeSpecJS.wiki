@@ -2,7 +2,7 @@
 Below is a list of currently support grammar. Please copy and paste them directly in to your feature specification files (.feature) file and replace the placeholders (marked within "<" and ">") with actual values. 
 
 ### URL Navigation
-* Navigate to "\<URL\>"
+* **Navigate to "\<URL\>"**
     * Sample Usage
         * **Given Navigate to "http://www.google.com"** -  _This will navigate the browser to google.com_
 
@@ -10,7 +10,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
          * _You can also use this with "Then", "And", "When"_
 
 ### Click on UI Elements
-* Click on "\<Element Key>\" with the "\<Selection Method>\" of "\<Selection Value>\"
+* **Click on "\<Element Key>\" with the "\<Selection Method>\" of "\<Selection Value>\"**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * _\<Selection Method\>_ - Indicate how you are going to identify the UI element in the DOM. At present, the following methods are allowed
         * _id_ - UI element is identified by using its Id property
@@ -25,7 +25,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
     * **_Notes_**
         * _You can also use this with "Then", "And", "Given"_
 
-* Click on "\<Element Key>\"
+* **Click on "\<Element Key>\"**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * Sample Usage
         * **When Click on "Submit Button"** - _This will search the object repository for an element with the element key of "Submit Button" and click on it. **Please note in order use this grammar, the element "Submit Button" has to be pre-defined in the object repository or you have to have defined it at least once before using the \<Selection Method\> and \<Selection Value\> grammar shown above.**_
@@ -34,7 +34,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
         * _In order use this grammar, the element with \<Element Key\> has to be pre-defined in the object repository or you have to have defined it at least once before using the grammar shown above_
 
 ### Verify UI Element Content
-* The content of "\<Element Key\>" with the "\<Selection Method\>" of "\<Selection Value\>" has text "\<Expected Text\>"
+* **The content of "\<Element Key\>" with the "\<Selection Method\>" of "\<Selection Value\>" has text "\<Expected Text\>"**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * _\<Selection Method\>_ - Indicate how you are going to identify the UI element in the DOM. At present, the following methods are allowed
         * _id_ - UI element is identified by using its Id property
@@ -49,7 +49,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
      * **_Notes_**
         * _You can also use this with "Then", "When", "Given"_
 
-* The content of "\<Element Key\>" has text "\<Expected Text\>"
+* **The content of "\<Element Key\>" has text "\<Expected Text\>"**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * _\<Expected Text\>_ - Expected text that need to be verified 
     * Sample Usage
@@ -58,7 +58,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
         * _You can also use this with "Then", "When", "Given"_
         * _In order use this grammar, the element with \<Element Key\> has to be pre-defined in the object repository or you have to have defined it at least once before using the grammar shown above_
 
-* Element "\<Element Key\>" contains text "\<Expected Text\>"
+* **Element "\<Element Key\>" contains text "\<Expected Text\>"**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * _\<Expected Text\>_ - Expected text that need to be verified 
     * Sample Usage
@@ -68,7 +68,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
         * _In order use this grammar, the element with \<Element Key\> has to be pre-defined in the object repository or you have to have defined it at least once before using the grammar shown above_
 
 ### Wait for an UI Element to Appear or to Show a Given Content
-* Wait for "\<Element Key\>" with the "\<Selection Method\>" of "\<Selection Value\>" to appear
+* **Wait for "\<Element Key\>" with the "\<Selection Method\>" of "\<Selection Value\>" to appear**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * _\<Selection Method\>_ - Indicate how you are going to identify the UI element in the DOM. At present, the following methods are allowed
         * _id_ - UI element is identified by using its Id property
@@ -82,7 +82,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
     * **_Notes_**
         * _You can also use this with "And", "When", "Given"_
 
-* Wait for "\<Element Key\>" to appear
+* **Wait for "\<Element Key\>" to appear**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * Sample Usage
         * **Then Wait for "More Information Text Area" to appear** -  _This will search the object repository for an element with the element key of "More Information Text Area" and wait for it to appear in the DOM. **Please note in order use this grammar, the element "More Information Text Area" has to be pre-defined in the object repository or you have to have defined it at least once before using the \<Selection Method\> and \<Selection Value\> grammar shown above.**_
@@ -90,7 +90,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
         * _You can also use this with "And", "When", "Given"_
         * _In order use this grammar, the element with \<Element Key\> has to be pre-defined in the object repository or you have to have defined it at least once before using the \<Selection Method\> and \<Selection Value\> grammar shown above._
 
-* Wait for "\<Element Key\>" with the "\<Selection Method\>" of "\<Selection Value\>" to contain text "\<Expected Text\>"
+* **Wait for "\<Element Key\>" with the "\<Selection Method\>" of "\<Selection Value\>" to contain text "\<Expected Text\>"**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * _\<Selection Method\>_ - Indicate how you are going to identify the UI element in the DOM. At present, the following methods are allowed
         * _id_ - UI element is identified by using its Id property
@@ -105,7 +105,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
     * **_Notes_**
         * _You can also use this with "And", "When", "Given"_
 
-* Wait for "\<Element Key\>" to contain text "\<Expected Text\>"
+* **Wait for "\<Element Key\>" to contain text "\<Expected Text\>"**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * _\<Expected Text\>_ - Expected text that need to be verified 
     * Sample Usage
@@ -114,7 +114,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
         * _You can also use this with "And", "When", "Given"_
         * _In order use this grammar, the element with \<Element Key\> has to be pre-defined in the object repository or you have to have defined it at least once before using the \<Selection Method\> and \<Selection Value\> grammar shown above._
 
-* Wait for "\<Seconds\>" seconds
+* **Wait for "\<Seconds\>" seconds**
     * _\<Seconds\>_ - Number of seconds we need to wait
     * Sample Usage
         * **And Wait for "2" seconds** - _This will pause the flow and wait 2 seconds before continuing. This is useful when we want to wait for elements to load or some async method to complete._
@@ -122,7 +122,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
         * _You can also use this with "Then", "When", "Given"_
 
 ### Working with popup windows and iframes
-* Switch to iframe "\<Element key\>" with the "<Selection Method>" of "\<Selection Value\>"
+* **Switch to iframe "\<Element key\>" with the "<Selection Method>" of "\<Selection Value\>"**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * _\<Selection Method\>_ - Indicate how you are going to identify the UI element in the DOM. At present, the following methods are allowed
         * _id_ - UI element is identified by using its Id property
@@ -136,7 +136,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
      * **_Notes_**
         * _You can also use this with "And", "When", "Given"_
 
-* Switch to iframe "\<Element key\>"
+* **Switch to iframe "\<Element key\>"**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * Sample Usage
         * **Then Switch to iframe "Result Frame"** -  _This will search the object repository for an iframe with the element key of "Result Frame" and switch to it. This will switch the dom structure to the one within the iframe. All consequent UI interactions will use the DOM model within the iframe until you switch back. **Please note in order use this grammar, the element "Result Frame" has to be pre-defined in the object repository or you have to have defined it at least once before using the \<Selection Method\> and \<Selection Value\> grammar shown above.**_
@@ -144,21 +144,21 @@ Below is a list of currently support grammar. Please copy and paste them directl
         * _You can also use this with "And", "When", "Given"_
         * _In order use this grammar, the element with \<Element Key\> has to be pre-defined in the object repository or you have to have defined it at least once before using the \<Selection Method\> and \<Selection Value\> grammar shown above._ 
 
-* Switch to popup window "\<Window or Tab Index\>"
+* **Switch to popup window "\<Window or Tab Index\>"**
     * _\<Window or Tab Index\>_ - Index number of the popup window. Index 0 is always the main window, Newly opened popups will be assigned incremental indexes starting from 1. 
     * Sample Usage
         * **Then Switch to popup window "1"** -  _This will switch the dom structure to the one in the first opened popup window. All consequent UI interactions will use the DOM model within the iframe until you switch back._
     * **_Notes_**
         * _You can also use this with "And", "When", "Given"_
 
-* Switch to main frame
+* **Switch to main frame**
     * Sample Usage
         * **Then Switch to main frame** -  _This will switch the dom structure back to the main window. You need to use this to return the dom structure to the main window after switching to an iframe or a popup window_
     * **_Notes_**
         * _You can also use this with "And", "When", "Given"_
 
 ### Select Drop Down Lists
-* Select value "\<Value\>" from "\<Element Key\>" with the "\<Selection Method\>" of "\<Selection Value\>"
+* **Select value "\<Value\>" from "\<Element Key\>" with the "\<Selection Method\>" of "\<Selection Value\>"**
     * _\<Element Key\>_ - Name of the UI Element you are interacting with
     * _\<Selection Method\>_ - Indicate how you are going to identify the UI element in the DOM. At present, the following methods are allowed
         * _id_ - UI element is identified by using its Id property
@@ -173,7 +173,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
     * **_Notes_**
         * _You can also use this with "Then", "When", "Given"_
 
-* Select value "\<Value\>" from "\<Element Key\>"
+* **Select value "\<Value\>" from "\<Element Key\>"**
      * _\<Element Key\>_ - Name of the UI Element you are interacting with
       * _\<Value\>_ - The Value of the \<option\> we want to select in the drop down.
     * Sample Usage
@@ -183,32 +183,32 @@ Below is a list of currently support grammar. Please copy and paste them directl
         * _In order use this grammar, the element with \<Element Key\> has to be pre-defined in the object repository or you have to have defined it at least once before using the \<Selection Method\> and \<Selection Value\> grammar shown above._ 
 
 ### Working with Alerts,Confirmation and Prompt dialogs
-* Accept the confirmation alert
+* **Accept the confirmation alert**
     * Sample Usage
         * **Then Accept the confirmation alert** - _This will simply accept the alert by clicking on the ok button_
      * **_Notes_**
         * _You can also use this with "And", "When", "Given"_
 
-* The alert message says "\<Expected Text\>"
+* **The alert message says "\<Expected Text\>"**
      * _\<Expected Text\>_ - Expected text that need to be verified 
     * Sample Usage
         * **Then The alert message says "Invalid Email Address"** - _This will verify the alert dialog message to be "Invalid Email Address_"
      * **_Notes_**
         * _You can also use this with "And", "When", "Given"_
 
-* I Dismiss the prompt dialog
+* **I Dismiss the prompt dialog**
     * Sample Usage
         * **Then I Dismiss the prompt dialog** - _This will Dismiss a prompt dialog by clicking on the "Cancel" button_
      * **_Notes_**
         * _You can also use this with "And", "When", "Given"_
 
-* I Accept the prompt dialog
+* **I Accept the prompt dialog**
     * Sample Usage
         * **Then I Accept the prompt dialog** - _This will Accept a prompt dialog by clicking on the "ok" button_
      * **_Notes_**
         * _You can also use this with "And", "When", "Given"_
 
-* I type "\<Input Text\>" into prompt
+* **I type "\<Input Text\>" into prompt**
      * _\<Input Text\>_ - Text to type in the prompt dialog
     * Sample Usage
         * **Then I type "Suren Rodrigo" into prompt** - _This will set the text in the prompt dialog to "Suren Rodrigo"_
@@ -216,7 +216,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
         * _You can also use this with "And", "When", "Given"_
 
 ### Drag and Drop Items
-* I drag "\<Dragable Element Key\>" with the "\<Dragable Element Selection Method\>" of "\<Dragable Element Selection Value\>" and drop on to "\<Droppable Element Key\>" with the "\<Droppable Element Selection Method\>" of "\<Droppable Element Selection Value\>"
+* **I drag "\<Dragable Element Key\>" with the "\<Dragable Element Selection Method\>" of "\<Dragable Element Selection Value\>" and drop on to "\<Droppable Element Key\>" with the "\<Droppable Element Selection Method\>" of "\<Droppable Element Selection Value\>"**
     * _\<Dragable Element Key\>, <Droppable Element Key\>_ - Name of the UI Elements you are interacting with
     * _\<Dragable Element Selection Method\>, \<Droppable Element Selection Method\>_ - Indicate how you are going to identify the UI element in the DOM. At present, the following methods are allowed
         * _id_ - UI element is identified by using its Id property
@@ -228,7 +228,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
     * Sample usage
         * **And I drag "User Widget" with the "id" of "user_widget" and drop on to "My Control Panel" with the "xpath" of "//html/div/div[1]"** - _This will drag an UI element with the id of "user_widget" and drop it on to another UI element with the xpath of "//html/div/div[1]". This will also create two object repository elements with the element keys of "user_widget" and "
 
-* I drag "<Dragable Element Key>" and drop on to "<Droppable Element Key>"
+* **I drag "<Dragable Element Key>" and drop on to "<Droppable Element Key>"**
     * _\<Dragable Element Key\>, <Droppable Element Key\>_ - Name of the UI Elements you are interacting with
     
     * Sample Usage
