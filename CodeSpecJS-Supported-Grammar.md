@@ -228,7 +228,7 @@ Below is a list of currently support grammar. Please copy and paste them directl
     * Sample usage
         * **And I drag "User Widget" with the "id" of "user_widget" and drop on to "My Control Panel" with the "xpath" of "//html/div/div[1]"** - _This will drag an UI element with the id of "user_widget" and drop it on to another UI element with the xpath of "//html/div/div[1]". This will also create two object repository elements with the element keys of "user_widget" and "
 
-* **I drag "<Dragable Element Key>" and drop on to "<Droppable Element Key>"**
+* **I drag "\<Dragable Element Key\>" and drop on to "\<Droppable Element Key\>"**
     * _\<Dragable Element Key\>, <Droppable Element Key\>_ - Name of the UI Elements you are interacting with
     
     * Sample Usage
