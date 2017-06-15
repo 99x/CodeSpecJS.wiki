@@ -1,0 +1,1 @@
+[Getting Started](https://github.com/99xt/CodeSpecJS/wiki/Getting-Started)
